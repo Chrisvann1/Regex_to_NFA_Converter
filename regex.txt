@@ -1,0 +1,11 @@
+alphabet = {'0','1'}
+0.*0|11*0
+
+This regular expression accepts
+
+  1. strings that have at least two characters
+     and both begin and end with '0'
+
+  2. strings that are start with a series of
+     '1's and end with exactly one '0'
+
